@@ -1,5 +1,7 @@
 # SEC EDGAR 美股财报 XBRL 与 arXiv / PubMed 科研论文 RAG — 零克隆 MCP Server & CLI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-yy3350008-lgtm-sec-edgar-arxiv-rag-mcp-5f015e7c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-yy3350008-lgtm-sec-edgar-arxiv-rag-mcp-5f015e7c)
+
 [English README](README.md) | [DEV.to 实战评测教程](https://dev.to/yy3350008lgtm/stop-feeding-15-mb-ixbrl-html-to-llms-zero-clone-sec-edgar-xbrl-arxivpubmed-rag-via-mcp-in-1-3706)
 
 ![Terminal Demo](assets/terminal-demo.svg)
