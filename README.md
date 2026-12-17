@@ -114,6 +114,15 @@ uvx git+https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp papers "financ
 | `compare_sec_financial_peers` | `tickers_or_ciks` (1–10), `form_types`, `demo` | `companiesCompared`, `peers` (`revenueUsd`, `revenueYoyPct`, `operatingMarginPct`, `netIncomeUsd`, `liabilitiesToAssetsPct`, `dilutedEps`, `filingUrl`) |
 | `search_arxiv_pubmed_rag` | `queries`, `sources` (`arxiv`, `pubmed`, `openalex`), `max_papers_per_source`, `min_publication_year`, `demo` | `sourceDb`, `impactScore`, `citationCount`, `title`, `authors`, `venue`, `doi`, `pdfUrl`, `bibtex`, `markdownRagChunk` |
 
+---
+
+## Self-Hosted Commercial Source Suite & Ready-to-Import n8n Workflows
+
+Prefer **air-gapped self-hosting** (zero recurring cloud API usage fees) or **ready-to-import `.n8n.json` automation workflows**?
+
+- **[10-in-1 Zero-Browser AI RAG & B2B Python + FastAPI + MCP Source Suite ($19)](https://6982433085133.gumroad.com/l/ai-rag-b2b-python-mcp-suite)** — Complete standalone commercial Python source for all 10 extraction engines (SEC EDGAR XBRL, Shopify SKU, AI Search/GEO, arXiv/PubMed, B2B Contacts, OpenAPI RAG, YouTube, GitHub, HN Buying Intent), unified FastAPI OpenAPI 3.0 Gateway, stdio MCP Server, and runnable Google Colab notebook.
+- **[3x Commercial n8n AI, SEC EDGAR XBRL & Shopify Automation Workflows Pack ($9)](https://6982433085133.gumroad.com/l/n8n-ai-sec-shopify-workflows)** — Production `.n8n.json` templates: 20-Node SEC EDGAR XBRL Financial Risk Alert -> Slack/Sheets, Competitor Shopify Multi-Variant Price-Drop & Restock Monitor -> Slack/Gmail, and Inbound Domain B2B Contact + GEO Score Sales Router.
+
 ## License
 
 MIT — [LICENSE](LICENSE)
