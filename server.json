@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yy3350008-lgtm/sec-edgar-arxiv-rag-mcp",
+  "title": "SEC EDGAR XBRL Filings & arXiv / PubMed Paper RAG",
+  "description": "Extract SEC EDGAR 10-K/10-Q/8-K US-GAAP XBRL financials & RAG chunks, and search arXiv/PubMed/OpenAlex papers.",
+  "websiteUrl": "https://apify.com/ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor",
+  "repository": {
+    "url": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp/releases/download/v0.1.0/sec-edgar-arxiv-rag-mcp.mcpb",
+      "fileSha256": "f6bc966a080173006f226f17c7667f300c71dd8fa972aba177e7bf3ef5c1a853",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "APIFY_TOKEN",
+          "description": "Apify API token (free $5/mo starter tier covers ~1,500+ runs/month, no credit card needed)",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

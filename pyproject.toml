@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sec-edgar-arxiv-rag-mcp"
+version = "0.1.0"
+description = "Zero-dependency CLI, GitHub Action & MCP Server for SEC EDGAR 10-K/10-Q/8-K XBRL Financial Filings RAG and arXiv / PubMed / OpenAlex Scientific Paper RAG."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Zayne Yang"}]
+keywords = ["sec-edgar", "xbrl", "10-k", "10-q", "financial-rag", "quant-finance", "arxiv", "pubmed", "openalex", "scientific-rag", "mcp", "mcp-server", "apify"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp"
+"SEC EDGAR Financial Filings RAG Actor" = "https://apify.com/ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor"
+"arXiv & PubMed Research Paper RAG Actor" = "https://apify.com/ponderable_zeitgeist/arxiv-pubmed-research-paper-rag-extractor"
+
+[project.scripts]
+sec-edgar-arxiv-rag-mcp = "sec_arxiv_rag_mcp:main"
+sec-arxiv-mcp = "sec_arxiv_rag_mcp:main"
+
+[tool.setuptools]
+py-modules = ["sec_arxiv_rag_mcp"]

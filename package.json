@@ -1,0 +1,41 @@
+{
+  "name": "sec-edgar-arxiv-rag-mcp",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI, GitHub Action & MCP Server for SEC EDGAR 10-K/10-Q/8-K XBRL Financial Filings RAG and arXiv / PubMed / OpenAlex Scientific Paper RAG.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Zayne Yang",
+  "homepage": "https://apify.com/ponderable_zeitgeist/sec-edgar-financial-filings-ai-rag-extractor",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp.git"
+  },
+  "bin": {
+    "sec-edgar-arxiv-rag-mcp": "./bin/cli.mjs",
+    "sec-arxiv-mcp": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/cli.mjs",
+    "sec_arxiv_rag_mcp.py",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "sec-edgar",
+    "xbrl",
+    "10-k",
+    "10-q",
+    "quant-finance",
+    "arxiv",
+    "pubmed",
+    "openalex",
+    "rag",
+    "apify"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

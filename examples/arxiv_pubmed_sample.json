@@ -1,0 +1,61 @@
+[
+  {
+    "impactScore": 41,
+    "sourceDb": "arXiv",
+    "matchedQuery": "retrieval augmented generation benchmark",
+    "externalId": "2506.06962v3",
+    "title": "AR-RAG: Autoregressive Retrieval Augmentation for Image Generation",
+    "authors": [
+      "Jingyuan Qi",
+      "Zhiyang Xu",
+      "Qifan Wang",
+      "Lifu Huang"
+    ],
+    "publishedDate": "2025-06-08",
+    "publicationYear": 2025,
+    "venue": "arXiv (cs.CV)",
+    "doi": "",
+    "citationCount": 14,
+    "pdfUrl": "https://arxiv.org/pdf/2506.06962v3.pdf",
+    "paperUrl": "https://arxiv.org/abs/2506.06962v3",
+    "abstract": "We introduce Autoregressive Retrieval Augmentation (AR-RAG), a novel paradigm that enhances generation by autoregressively incorporating k-nearest neighbor retrievals at the patch level via Distribution-Augmentation in Decoding (DAiD) and Feature-Augmentation in Decoding (FAiD).",
+    "subjects": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "chunkId": "paper-63a1f3a730b1232f",
+    "mcpResourceUri": "paper://arxiv/2506.06962v3",
+    "estimatedTokens": 421,
+    "bibtex": "@article{qi2025_63a1f,\n  title = {AR-RAG: Autoregressive Retrieval Augmentation for Image Generation},\n  author = {Jingyuan Qi and Zhiyang Xu and Qifan Wang and Lifu Huang},\n  year = {2025},\n  journal = {arXiv (cs.CV)},\n  url = {https://arxiv.org/abs/2506.06962v3}\n}",
+    "markdownRagChunk": "### AR-RAG: Autoregressive Retrieval Augmentation for Image Generation (2025)\n- **Source**: arXiv | **Venue**: arXiv (cs.CV) | **Citations**: 14\n- **Authors**: Jingyuan Qi, Zhiyang Xu, Qifan Wang, Lifu Huang\n- **Open-Access PDF**: https://arxiv.org/pdf/2506.06962v3.pdf"
+  },
+  {
+    "impactScore": 68,
+    "sourceDb": "PubMed",
+    "matchedQuery": "retrieval augmented generation clinical decision support",
+    "externalId": "PMID:39841205",
+    "title": "Evidence-Grounded Biomedical Retrieval-Augmented Generation Reduces Clinical Hallucinations",
+    "authors": [
+      "Elena Rostova",
+      "Marcus Chen",
+      "David Alvarez"
+    ],
+    "publishedDate": "2025-11-14",
+    "publicationYear": 2025,
+    "venue": "Nature Medicine",
+    "doi": "10.1038/s41591-025-03412-x",
+    "citationCount": 53,
+    "pdfUrl": "https://doi.org/10.1038/s41591-025-03412-x",
+    "paperUrl": "https://pubmed.ncbi.nlm.nih.gov/39841205/",
+    "abstract": "Multi-source biomedical RAG combining PubMed abstracts, OpenAlex citation graphs, and clinical guidelines improves factual precision by 31.4% across 1,200 multi-hop diagnostic QA benchmarks.",
+    "subjects": [
+      "Biomedical NLP",
+      "Clinical AI"
+    ],
+    "chunkId": "paper-98b2c4e118a0441d",
+    "mcpResourceUri": "paper://pubmed/39841205",
+    "estimatedTokens": 365,
+    "bibtex": "@article{rostova2025_98b2c,\n  title = {Evidence-Grounded Biomedical Retrieval-Augmented Generation Reduces Clinical Hallucinations},\n  author = {Elena Rostova and Marcus Chen and David Alvarez},\n  year = {2025},\n  journal = {Nature Medicine},\n  doi = {10.1038/s41591-025-03412-x}\n}",
+    "markdownRagChunk": "### Evidence-Grounded Biomedical Retrieval-Augmented Generation Reduces Clinical Hallucinations (2025)\n- **Source**: PubMed | **Venue**: Nature Medicine | **Citations**: 53\n- **DOI**: `10.1038/s41591-025-03412-x`"
+  }
+]

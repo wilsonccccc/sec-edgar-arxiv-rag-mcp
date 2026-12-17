@@ -1,0 +1,41 @@
+name: "SEC EDGAR Financial XBRL & arXiv/PubMed RAG Digest"
+description: "Extract normalized SEC EDGAR 10-K/10-Q/8-K XBRL financials or arXiv/PubMed/OpenAlex papers into GitHub Actions Step Summaries."
+author: "Zayne Yang"
+branding:
+  icon: "book-open"
+  color: "blue"
+
+inputs:
+  mode:
+    description: "Command mode: 'sec', 'peers', or 'papers'"
+    required: false
+    default: "peers"
+  targets:
+    description: "Space-separated US tickers/CIKs (for sec/peers) or quoted search query (for papers)"
+    required: false
+    default: "NVDA MSFT"
+  apify-token:
+    description: "Apify API token (omit only when demo is 'true')"
+    required: false
+    default: ""
+  demo:
+    description: "Set to 'true' to run offline verified sample without APIFY_TOKEN"
+    required: false
+    default: "false"
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run SEC EDGAR / Scientific RAG Report
+      shell: bash
+      env:
+        APIFY_TOKEN: ${{ inputs.apify-token }}
+        INPUT_MODE: ${{ inputs.mode }}
+        INPUT_TARGETS: ${{ inputs.targets }}
+        INPUT_DEMO: ${{ inputs.demo }}
+      run: |
+        DEMO_FLAG=""
+        if [ "$INPUT_DEMO" = "true" ]; then
+          DEMO_FLAG="--demo"
+        fi
+        python3 "${{ github.action_path }}/sec_arxiv_rag_mcp.py" "$INPUT_MODE" $INPUT_TARGETS $DEMO_FLAG --format markdown --step-summary
