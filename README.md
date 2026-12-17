@@ -7,6 +7,10 @@
 [![Release v0.1.0](https://img.shields.io/badge/Release-v0.1.0_(.whl_%2B_.mcpb)-blue)](https://github.com/yy3350008-lgtm/sec-edgar-arxiv-rag-mcp/releases/latest)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
+**[English](README.md) · [简体中文 Showcase](README_ZH.md) · [Read the Benchmark Tutorial on DEV.to](https://dev.to/yy3350008lgtm/stop-feeding-15-mb-ixbrl-html-to-llms-zero-clone-sec-edgar-xbrl-arxivpubmed-rag-via-mcp-in-1-3706)**
+
+![Terminal Demo](assets/terminal-demo.svg)
+
 ## 1-Command Zero-Clone Install (No `git clone`, Zero Dependencies)
 
 Connect **Claude Desktop, Cursor, Windsurf, Cline, VS Code Copilot, or CI pipelines** to official **SEC EDGAR `10-K` / `10-Q` / `8-K` US-GAAP XBRL financials** and **arXiv + PubMed + OpenAlex scientific papers** in one line:
